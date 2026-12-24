@@ -15,7 +15,7 @@
 
 **Computer Science Student @ MIU · Technical Head @ MSP Tech Club · Aspiring Full-Stack Developer**
 
-Computer Science student with a strong foundation in problem-solving and software engineering. Passionate about building functional, user-centric web applications, mentoring peers, and tackling algorithmic challenges.
+Computer Science student with a strong foundation in problem solving and software engineering. Passionate about building functional, user centric web applications, mentoring peers, and tackling algorithmic challenges.
 
 - 🏆 **Technical Head** @ Microsoft Student Partners (MSP MIU): leading technical workshops & mentoring members
 - 🏅 **ECPC Contestant** & competitive programming enthusiast
