@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/name-dark.svg" />
-  <img src="./assets/name-light.svg" width="100%" alt="Israa Mohammed" />
+  <img src="./assets/name-light.svg" width="60%" alt="Israa Mohammed" />
 </picture>
 
 <a href="https://www.linkedin.com/in/israa-mohammed-2072a438b/"><img src="https://img.shields.io/badge/LinkedIn-5ef2ff?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn" /></a>
@@ -36,8 +36,8 @@ Computer Science student with a strong foundation in problem-solving and softwar
 
 Regular problem solver across competitive platforms:
 
-<a href="https://codeforces.com/profile/imocode"><img src="https://img.shields.io/badge/Codeforces-imocode-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=17132b" height="30" alt="Codeforces: imocode" /></a>
-<a href="https://vjudge.net/user/israacode01"><img src="https://img.shields.io/badge/VJudge-israacode01-8b5cf6?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=17132b" height="30" alt="VJudge: israacode01" /></a>
+<a href="https://codeforces.com/profile/imocode"><img src="https://img.shields.io/badge/Codeforces-imocode-ffd75e?style=for-the-badge&logo=codeforces&logoColor=black&labelColor=17132b" height="30" alt="Codeforces: imocode" /></a>
+<a href="https://vjudge.net/user/israacode01"><img src="https://img.shields.io/badge/VJudge-israacode01-6ee7a0?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=17132b" height="30" alt="VJudge: israacode01" /></a>
 
 ## 🎮 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/side-quests-dark.svg" /><img src="./assets/side-quests-light.svg" height="15" alt="Side Quests" /></picture>
 
