@@ -8,7 +8,6 @@
 <a href="https://www.linkedin.com/in/israa-mohammed-2072a438b/"><img src="https://img.shields.io/badge/LinkedIn-5ef2ff?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn" /></a>
 <a href="mailto:israamohammedcs@gmail.com"><img src="https://img.shields.io/badge/Email-ff6ec7?style=for-the-badge&logo=gmail&logoColor=black" alt="Email" /></a>
 <a href="https://codeforces.com/profile/imocode"><img src="https://img.shields.io/badge/Codeforces-ffd75e?style=for-the-badge&logo=codeforces&logoColor=black" alt="Codeforces" /></a>
-<a href="https://vjudge.net/user/israacode01"><img src="https://img.shields.io/badge/VJudge-6ee7a0?style=for-the-badge" alt="VJudge" /></a>
 
 </div>
 
