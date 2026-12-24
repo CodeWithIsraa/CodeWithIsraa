@@ -42,7 +42,7 @@ Regular problem solver across competitive platforms:
 ## 🎮 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/side-quests-dark.svg" /><img src="./assets/side-quests-light.svg" height="15" alt="Side Quests" /></picture>
 
 <p align="left">
-<a href="https://github.com/CodeWithIsraa/PlantsVSZombies"><img src="./assets/pvz-card.svg" width="49%" alt="Plants vs. Zombies: a Java and JavaFX tower-defense game. View repository" /></a>
+<a href="https://github.com/CodeWithIsraa/PlantsVSZombies"><img src="./assets/pvz-card.svg" width="40%" alt="Plants vs. Zombies: a Java and JavaFX tower-defense game. View repository" /></a>
 </p>
 
 ## 🎒 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/inventory-dark.svg" /><img src="./assets/inventory-light.svg" height="15" alt="Inventory" /></picture>
