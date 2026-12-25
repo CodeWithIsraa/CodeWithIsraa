@@ -38,9 +38,6 @@ Regular problem solver across competitive platforms:
 <a href="https://codeforces.com/profile/imocode" target="_blank">
   <img src="https://img.shields.io/static/v1?message=Codeforces&logo=codeforces&label=imocode&color=1F8ACB&logoColor=white&style=for-the-badge" height="35" alt="Codeforces" />
 </a>
-<a href="https://vjudge.net/user/israacode01" target="_blank">
-  <img src="https://img.shields.io/static/v1?message=Vjudge&logo=codeforces&label=israacode01&color=555555&logoColor=white&style=for-the-badge" height="35" alt="Vjudge" />
-</a>
 
 ## 🎮 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/side-quests-dark.svg" /><img src="./assets/side-quests-light.svg" height="15" alt="Side Quests" /></picture>
 
